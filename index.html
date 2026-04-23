@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluación</title>
+
+    <!--Icono-->
+    <link rel="icon" href="./images/icono cotizacion.png" type="imagen/png" >
+    <!--CSS-->
+    <link rel="stylesheet" href="./css/estilos.css">
+</head>
+<body>
+    <h1>Sistema profesional Automatizador de cotizaciones</h1>
+    <input type="text" id="cliente" placeholder="Ingrese nombre del cliente">
+    <select id="evento">
+        <option value="Boda">Boda</option>
+        <option value="Cumpleaños">Cumpleaños</option>
+        <option value="Empresarial">Empresarial</option>
+    </select>
+
+    <select id="paquete">
+        <option value="basico">Básico</option>
+        <option value="medio">Medio</option>
+        <option value="premium">premium</option>
+    </select>
+    <button onclick="recuperarDatos()">Generar PDF</button>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <!--Cdn-->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.25/jspdf.plugin.autotable.min.js"></script>
+    <!--Js-->
+    <script src="./js/script.js"></script>
+    <script src="./js/jspdf.js"></script>
+    <script src="./js/jspdf-autotable.js"></script>
+
+</body>
+</html>

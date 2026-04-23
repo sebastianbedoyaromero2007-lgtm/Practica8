@@ -1,0 +1,23 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    background: #9df5c673;
+    margin-top: 60px;
+}
+input,select{
+    padding: 10px;
+    margin: 10px;
+    width: 220px;
+    border: 1px solid #98F4C3;
+    border-radius:  5px;
+}
+button{
+    padding: 12px 25px;
+    background: #63AA4A ;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+button:hover{
+    background: #64aa4aa2 ;
+}
